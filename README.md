@@ -22,8 +22,8 @@ This assignment is a command-line Product Explorer system that uses file handlin
 ## Files
 
 * `part3_api_files.py` → main program file
-* `python_notes.txt` → file used for read/write operations
-* `error_log.txt` → log file generated during execution
+* `python_notes.txt` → file generated during execution
+* `error_log.txt` → file generated during execution
 
 ---
 
