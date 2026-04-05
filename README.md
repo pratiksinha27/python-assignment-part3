@@ -6,7 +6,7 @@
 
 ## File I/O, APIs & Exception Handling
 
-This project is a command-line Product Explorer system that uses file handling, API integration, and exception handling to process and display data.
+This assignment is a command-line Product Explorer system that uses file handling, API integration, and exception handling to process and display data.
 
 ---
 
@@ -24,13 +24,6 @@ This project is a command-line Product Explorer system that uses file handling, 
 * `part3_api_files.py` → main program file
 * `python_notes.txt` → file used for read/write operations
 * `error_log.txt` → log file generated during execution
-
----
-
-## Requirements
-
-* Python 3.x
-* requests library (`pip install requests`)
 
 ---
 
